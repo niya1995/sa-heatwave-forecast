@@ -1,0 +1,24 @@
+# --- Large data (ERA5 / Open-Meteo; re-create with 01_download.py + 02_preprocess.py) ---
+data/
+dataset/
+*.nc
+*.npz
+*.npy
+
+# --- Model weights (too large for GitHub; >100 MB total) ---
+checkpoints/*.pt
+*.pt
+*.pth
+
+# --- Credentials (never commit) ---
+.cdsapirc
+.env
+*.env
+
+# --- Python / Jupyter clutter ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# --- macOS ---
+.DS_Store

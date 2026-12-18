@@ -1,0 +1,187 @@
+{
+ "n_test_starts": 1051,
+ "saws_heatwave_cells_days": 96907,
+ "bias_correction_from": "test",
+ "case_study": {
+  "start": "2019-11-25",
+  "dates": [
+   "2019-11-26",
+   "2019-11-27",
+   "2019-11-28",
+   "2019-11-29",
+   "2019-11-30",
+   "2019-12-01",
+   "2019-12-02"
+  ]
+ },
+ "skill_score": [
+  {
+   "loss": "single",
+   "definition": "saws",
+   "lead": 1,
+   "skill_score_pct": 7.799629108691574
+  },
+  {
+   "loss": "single",
+   "definition": "saws",
+   "lead": 2,
+   "skill_score_pct": -2.7248061302363125
+  },
+  {
+   "loss": "single",
+   "definition": "saws",
+   "lead": 3,
+   "skill_score_pct": -7.918769266566095
+  },
+  {
+   "loss": "single",
+   "definition": "saws",
+   "lead": 4,
+   "skill_score_pct": -10.84494715796347
+  },
+  {
+   "loss": "single",
+   "definition": "saws",
+   "lead": 5,
+   "skill_score_pct": -8.759513974923717
+  },
+  {
+   "loss": "single",
+   "definition": "saws",
+   "lead": 6,
+   "skill_score_pct": -5.90198443699419
+  },
+  {
+   "loss": "single",
+   "definition": "saws",
+   "lead": 7,
+   "skill_score_pct": -2.857972906960349
+  },
+  {
+   "loss": "single",
+   "definition": "p90",
+   "lead": 1,
+   "skill_score_pct": 6.931595732546358
+  },
+  {
+   "loss": "single",
+   "definition": "p90",
+   "lead": 2,
+   "skill_score_pct": 0.5610585178988159
+  },
+  {
+   "loss": "single",
+   "definition": "p90",
+   "lead": 3,
+   "skill_score_pct": -2.4739737374692483
+  },
+  {
+   "loss": "single",
+   "definition": "p90",
+   "lead": 4,
+   "skill_score_pct": -3.9125424980103407
+  },
+  {
+   "loss": "single",
+   "definition": "p90",
+   "lead": 5,
+   "skill_score_pct": -1.937096133501992
+  },
+  {
+   "loss": "single",
+   "definition": "p90",
+   "lead": 6,
+   "skill_score_pct": -1.8856282888890075
+  },
+  {
+   "loss": "single",
+   "definition": "p90",
+   "lead": 7,
+   "skill_score_pct": -0.8746605119595685
+  },
+  {
+   "loss": "multi",
+   "definition": "saws",
+   "lead": 1,
+   "skill_score_pct": -7.724029815519162
+  },
+  {
+   "loss": "multi",
+   "definition": "saws",
+   "lead": 2,
+   "skill_score_pct": -2.7136878748469373
+  },
+  {
+   "loss": "multi",
+   "definition": "saws",
+   "lead": 3,
+   "skill_score_pct": -4.204659466704519
+  },
+  {
+   "loss": "multi",
+   "definition": "saws",
+   "lead": 4,
+   "skill_score_pct": -4.942777349092764
+  },
+  {
+   "loss": "multi",
+   "definition": "saws",
+   "lead": 5,
+   "skill_score_pct": -3.5918994551283
+  },
+  {
+   "loss": "multi",
+   "definition": "saws",
+   "lead": 6,
+   "skill_score_pct": -1.1407871213912069
+  },
+  {
+   "loss": "multi",
+   "definition": "saws",
+   "lead": 7,
+   "skill_score_pct": -0.005772665041892111
+  },
+  {
+   "loss": "multi",
+   "definition": "p90",
+   "lead": 1,
+   "skill_score_pct": 3.437753259595766
+  },
+  {
+   "loss": "multi",
+   "definition": "p90",
+   "lead": 2,
+   "skill_score_pct": 2.2990572272734155
+  },
+  {
+   "loss": "multi",
+   "definition": "p90",
+   "lead": 3,
+   "skill_score_pct": -1.542757650024007
+  },
+  {
+   "loss": "multi",
+   "definition": "p90",
+   "lead": 4,
+   "skill_score_pct": -2.846046601315466
+  },
+  {
+   "loss": "multi",
+   "definition": "p90",
+   "lead": 5,
+   "skill_score_pct": -1.4208386737140533
+  },
+  {
+   "loss": "multi",
+   "definition": "p90",
+   "lead": 6,
+   "skill_score_pct": -0.4483256286486492
+  },
+  {
+   "loss": "multi",
+   "definition": "p90",
+   "lead": 7,
+   "skill_score_pct": -0.611327350665114
+  }
+ ]
+}
